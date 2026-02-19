@@ -1,0 +1,83 @@
+/* This is how you write a comment in css */
+
+/* element selector example
+h1 {
+  font-size: 3rem;
+}
+*/
+/* class selector example
+.card {
+  background-color: crimson;
+  color: whitesmoke;
+}
+*/
+/* text styling */
+body {
+    width: 600px;
+    margin: auto;
+    font-family: Lucida sans; color: #00376c;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+    border-bottom-style: solid;
+    border-bottom-width : 2px;
+    border-bottom-color : #7b7b7b;
+}
+
+h3 {
+color:#1577ff;
+border-bottom-style: solid;
+border-bottom-width: 2px;
+border-bottom-color: #1577ff;
+display: inline-block; /*not sure if inline block was covered but it is another way to have the border inline fit the text while still allowing the dev to add padding and margins as needed*/
+} 
+
+.services p, footer p {
+font-style: italic;
+}
+
+footer a {
+  text-decoration: none;
+  color:#00376c;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Layout */
+
+h1{
+
+    border-bottom-style : solid; 
+    border-bottom-width : 6px;
+    border-bottom-color : #7b7b7b;
+    line-height: 80px;
+}
+
+h1, footer {
+    text-align: center;
+    background-color: #c7e3ff;
+    margin-bottom: 40px;
+}
+
+footer{
+    padding : 10px;
+}
+
+.story, .services, .locations {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-bottom: 40px;
+    background-color: #e7e7e7;
+}
+
+img {
+width : 150px
+}
